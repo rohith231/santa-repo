@@ -1,0 +1,128 @@
+{
+  "version": 3,
+  "pages404": true,
+  "caseSensitive": false,
+  "basePath": "",
+  "redirects": [
+    {
+      "source": "/:path+/",
+      "destination": "/:path+",
+      "internal": true,
+      "priority": true,
+      "statusCode": 308,
+      "regex": "^(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))/$"
+    }
+  ],
+  "headers": [],
+  "rewrites": {
+    "beforeFiles": [],
+    "afterFiles": [],
+    "fallback": []
+  },
+  "dynamicRoutes": [],
+  "staticRoutes": [
+    {
+      "page": "/",
+      "regex": "^/(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/(?:/)?$"
+    },
+    {
+      "page": "/_global-error",
+      "regex": "^/_global\\-error(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_global\\-error(?:/)?$"
+    },
+    {
+      "page": "/_not-found",
+      "regex": "^/_not\\-found(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_not\\-found(?:/)?$"
+    },
+    {
+      "page": "/api/2fa/request",
+      "regex": "^/api/2fa/request(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/2fa/request(?:/)?$"
+    },
+    {
+      "page": "/api/2fa/verify",
+      "regex": "^/api/2fa/verify(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/2fa/verify(?:/)?$"
+    },
+    {
+      "page": "/api/customers/create",
+      "regex": "^/api/customers/create(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/customers/create(?:/)?$"
+    },
+    {
+      "page": "/api/customers/get",
+      "regex": "^/api/customers/get(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/customers/get(?:/)?$"
+    },
+    {
+      "page": "/api/gifts/get",
+      "regex": "^/api/gifts/get(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/gifts/get(?:/)?$"
+    },
+    {
+      "page": "/api/gifts/update",
+      "regex": "^/api/gifts/update(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/gifts/update(?:/)?$"
+    },
+    {
+      "page": "/api/santa/advance",
+      "regex": "^/api/santa/advance(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/santa/advance(?:/)?$"
+    },
+    {
+      "page": "/api/santa/reset",
+      "regex": "^/api/santa/reset(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/santa/reset(?:/)?$"
+    },
+    {
+      "page": "/api/santa/track",
+      "regex": "^/api/santa/track(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/santa/track(?:/)?$"
+    },
+    {
+      "page": "/api/wishlists/get",
+      "regex": "^/api/wishlists/get(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/wishlists/get(?:/)?$"
+    },
+    {
+      "page": "/api/wishlists/update",
+      "regex": "^/api/wishlists/update(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/wishlists/update(?:/)?$"
+    }
+  ],
+  "dataRoutes": [],
+  "rsc": {
+    "header": "rsc",
+    "varyHeader": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+    "prefetchHeader": "next-router-prefetch",
+    "didPostponeHeader": "x-nextjs-postponed",
+    "contentTypeHeader": "text/x-component",
+    "suffix": ".rsc",
+    "prefetchSuffix": ".prefetch.rsc",
+    "prefetchSegmentHeader": "next-router-segment-prefetch",
+    "prefetchSegmentSuffix": ".segment.rsc",
+    "prefetchSegmentDirSuffix": ".segments",
+    "clientParamParsing": false,
+    "dynamicRSCPrerender": false
+  },
+  "rewriteHeaders": {
+    "pathHeader": "x-nextjs-rewritten-path",
+    "queryHeader": "x-nextjs-rewritten-query"
+  }
+}

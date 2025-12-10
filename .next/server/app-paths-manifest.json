@@ -1,0 +1,16 @@
+{
+  "/_global-error/page": "app/_global-error/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/api/2fa/request/route": "app/api/2fa/request/route.js",
+  "/api/2fa/verify/route": "app/api/2fa/verify/route.js",
+  "/api/customers/create/route": "app/api/customers/create/route.js",
+  "/api/customers/get/route": "app/api/customers/get/route.js",
+  "/api/gifts/get/route": "app/api/gifts/get/route.js",
+  "/api/gifts/update/route": "app/api/gifts/update/route.js",
+  "/api/santa/advance/route": "app/api/santa/advance/route.js",
+  "/api/santa/reset/route": "app/api/santa/reset/route.js",
+  "/api/santa/track/route": "app/api/santa/track/route.js",
+  "/api/wishlists/get/route": "app/api/wishlists/get/route.js",
+  "/api/wishlists/update/route": "app/api/wishlists/update/route.js",
+  "/page": "app/page.js"
+}

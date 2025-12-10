@@ -1,0 +1,16 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/api/2fa/request/route": "/api/2fa/request",
+  "/api/2fa/verify/route": "/api/2fa/verify",
+  "/api/customers/create/route": "/api/customers/create",
+  "/api/customers/get/route": "/api/customers/get",
+  "/api/gifts/get/route": "/api/gifts/get",
+  "/api/gifts/update/route": "/api/gifts/update",
+  "/api/santa/advance/route": "/api/santa/advance",
+  "/api/santa/reset/route": "/api/santa/reset",
+  "/api/santa/track/route": "/api/santa/track",
+  "/api/wishlists/get/route": "/api/wishlists/get",
+  "/api/wishlists/update/route": "/api/wishlists/update",
+  "/page": "/"
+}

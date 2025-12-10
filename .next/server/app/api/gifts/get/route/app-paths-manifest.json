@@ -1,0 +1,3 @@
+{
+  "/api/gifts/get/route": "app/api/gifts/get/route.js"
+}
